@@ -140,4 +140,6 @@ Actualiza una base `fishgold_db` existente. Se debe hacer un respaldo antes de e
 4. Compilar y ejecutar la aplicación:
    ```bash
    mvn clean compile exec:java
+   ## 7. Módulo de Seguridad y Usuarios
+- Autenticación segura de administradores, supervisores y operadores de muelle.
    ```
