@@ -1,4 +1,4 @@
-#Video de tarea Grupal:https://youtu.be/kyCRCtQ0K14 
+Video de tarea Grupal:https://youtu.be/kyCRCtQ0K14 
 # FishGold - Sistema de Gestión Pesquera
 Proyecto grupal desarrollado en Java (Swing + MySQL + Maven) para el control de trabajadores, planificación de faenas, asistencia y liquidación de capturas pesqueras.
 
