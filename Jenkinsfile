@@ -48,21 +48,21 @@ pipeline {
         success {
             archiveArtifacts artifacts: 'target/*.jar', fingerprint: true
             echo "Pipeline exitoso: ${env.JOB_NAME} #${env.BUILD_NUMBER}"
-            // Descomentar al configurar SMTP o Slack en Jenkins:
-            // emailext(
-            //     subject: "EXITO: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
-            //     body: "El pipeline de FishGold finalizo correctamente.\nBuild: ${env.BUILD_URL}",
-            //     to: 'equipo@ejemplo.com'
-            // )
+            emailext(
+                from: 'miguelfuentes6@gmail.com',
+                subject: "EXITO: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
+                body: "El pipeline de FishGold finalizo correctamente.\nBuild: ${env.BUILD_URL}",
+                to: 'miguelfuentes6@gmail.com'
+            )
         }
         failure {
             echo "Pipeline fallido: ${env.JOB_NAME} #${env.BUILD_NUMBER}"
-            // Descomentar al configurar SMTP o Slack en Jenkins:
-            // emailext(
-            //     subject: "FALLO: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
-            //     body: "El pipeline de FishGold fallo. Revisar consola:\n${env.BUILD_URL}",
-            //     to: 'equipo@ejemplo.com'
-            // )
+            emailext(
+                from: 'miguelfuentes6@gmail.com',
+                subject: "FALLO: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
+                body: "El pipeline de FishGold fallo. Revisar consola:\n${env.BUILD_URL}",
+                to: 'miguelfuentes6@gmail.com'
+            )
         }
     }
 }
