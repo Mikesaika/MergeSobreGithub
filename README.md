@@ -45,7 +45,7 @@ El repositorio incluye un `Jenkinsfile` en la raíz con las siguientes etapas:
 1. **Build:** Compilación del código fuente con Maven (`mvn clean compile`).
 2. **Test:** Ejecución de pruebas unitarias con JUnit 5 (`mvn test`) y recolección de reportes Surefire.
 3. **Deploy:** Empaquetado del JAR ejecutable (`mvn package -DskipTests`) y despliegue en el entorno de prueba local (`deploy_env/fishgold.jar`).
-4. **Post-acciones:** Archivado de artefactos y plantilla lista para notificaciones por correo/Slack.
+4. **Post-acciones:** Archivado de artefactos y notificaciones automáticas por correo electrónico (`emailext`), con ejecución automática mediante Webhook de GitHub.
 
 
 ## Descripción del Proyecto (`fishgold`)
