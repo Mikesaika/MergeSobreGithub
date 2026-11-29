@@ -1,5 +1,11 @@
-Video de tarea Grupal:https://youtu.be/kyCRCtQ0K14 
 # FishGold - Sistema de Gestión Pesquera
+
+> [!IMPORTANT]
+> ### Video de Presentación — Tarea Grupal
+> - **Video en YouTube:** [Ver presentación en YouTube](https://youtu.be/kyCRCtQ0K14)
+> - **Respaldo en Google Drive:** [Abrir carpeta de respaldo en Drive](https://drive.google.com/drive/folders/1E013fUjOmeGKwoaiX1hrQBTEqKHBWwsG?usp=sharing)
+> - **Respaldo local en el repositorio:** `respaldo video tarea grupal/Presentacion de la tarea grupal respaldo.mov` (Git LFS)
+
 Proyecto grupal desarrollado en Java (Swing + MySQL + Maven) para el control de trabajadores, planificación de faenas, asistencia y liquidación de capturas pesqueras.
 
 ## Requisitos del entorno
