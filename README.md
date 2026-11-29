@@ -121,3 +121,9 @@ Actualiza una base `fishgold_db` existente. Se debe hacer un respaldo antes de e
 - Agrega, si falta, el campo `estado_asistencia`.
 
 > Nota: la sintaxis `ADD COLUMN IF NOT EXISTS` de este script funciona en MariaDB, pero MySQL 8 no la admite.
+
+## 5. Módulos Operativos Principales
+- **Control de Trabajadores:** Registro de pescadores, cargos a bordo y datos personales.
+- **Asistencia y Faenas:** Registro de embarques, fechas de zarpe y retorno de naves.
+- **Liquidación de Capturas:** Cálculo automático de ingresos brutos por especie marina y descuentos salariales.
+- **Dashboard Estadístico:** Visualización de métricas de captura mensual y eficiencia operativa.
