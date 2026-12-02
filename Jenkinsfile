@@ -52,7 +52,7 @@ pipeline {
                 from: 'miguelfuentes6@gmail.com',
                 subject: "EXITO: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
                 body: "El pipeline de FishGold finalizo correctamente.\nBuild: ${env.BUILD_URL}",
-                to: 'miguelfuentes6@gmail.com'
+                to: 'miguelfuentes6@gmail.com, ric.castro.alv@gmail.com'
             )
         }
         failure {
@@ -61,7 +61,7 @@ pipeline {
                 from: 'miguelfuentes6@gmail.com',
                 subject: "FALLO: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
                 body: "El pipeline de FishGold fallo. Revisar consola:\n${env.BUILD_URL}",
-                to: 'miguelfuentes6@gmail.com'
+                to: 'miguelfuentes6@gmail.com, ric.castro.alv@gmail.com'
             )
         }
     }
