@@ -1,4 +1,4 @@
-# FishGold - Sistema de Gestión Pesquera
+# FishGold - Sistema de Gestión Pesquera ug 2026
 
 > [!IMPORTANT]
 > ### Video de Presentación — Tarea Grupal
